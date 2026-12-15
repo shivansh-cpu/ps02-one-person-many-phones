@@ -1,6 +1,6 @@
 # PS-02 One Person, Many Phones
 
-Team ID: TB-___
+Team ID: TB-shivansh,tanmay,tathagata___
 
     pip install -r requirements.txt
     python run.py --input applications.csv --output scores.csv
