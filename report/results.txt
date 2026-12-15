@@ -1,0 +1,15 @@
+new seeds, model only              score  87.3 | recall@2% 0.871 | ring precision 0.885 | ring recall 0.864
+new seeds, model + rules           score  87.1 | recall@2% 0.858 | ring precision 0.890 | ring recall 0.877
+ring cut-offs: flag=0.70 pull=0.05
+
+recall on a family: never seen (model only) | never seen (model + rules) | seen (model + rules)
+shared_account   0.676 | 0.644 | 0.809
+device_farm      0.194 | 0.349 | 0.827
+sim_rotation     0.872 | 0.867 | 0.870
+id_chain         0.870 | 0.867 | 0.870
+burst            0.000 | 0.525 | 0.913
+agent_ring       0.021 | 0.708 | 0.860
+
+The figures above are causal mode. Same new seeds, measured separately:
+causal  score 87.1 | recall 0.858 | ring precision 0.890 | ring recall 0.877
+batch   score 94.4 | recall 0.950 | ring precision 0.920 | ring recall 0.957
